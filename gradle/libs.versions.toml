@@ -17,6 +17,7 @@ composeBom = "2026.02.01"
 loggingInterceptor = "5.4.0"
 materialIconsExtendedVersion = "1.7.8"
 moshiKotlin = "1.15.2"
+navigation3Runtime = "1.2.0-alpha05"
 navigationCompose = "2.9.8"
 retrofit = "3.0.0"
 retrofit2KotlinxSerializationConverter = "1.0.0"
@@ -26,6 +27,8 @@ roomRuntime = "2.8.4"
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 androidx-hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
 androidx-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "materialIconsExtendedVersion" }
+androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "navigation3Runtime" }
+androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "navigation3Runtime" }
 androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
 androidx-room-common = { module = "androidx.room:room-common", version.ref = "roomRuntime" }
 androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRuntime" }
