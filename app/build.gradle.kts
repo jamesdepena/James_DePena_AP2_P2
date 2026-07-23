@@ -10,9 +10,7 @@ plugins {
 android {
     namespace = "edu.ucne.james_depena_ap2_p2"
     compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
+        version = release(37)
     }
 
     defaultConfig {
